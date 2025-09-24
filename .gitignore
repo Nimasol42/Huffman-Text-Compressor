@@ -1,0 +1,14 @@
+# Object files
+*.o
+*.obj
+
+# Executables
+FoP_Finalproject
+
+# Build directories
+/build/
+/bin/
+/out/
+
+# Logs
+*.log
